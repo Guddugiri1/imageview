@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mediaFragment">
+
+    <fragment
+        android:id="@+id/mediaFragment"
+        android:name="com.mcg.imageview.ui.main.MediaFragment"
+        android:label="Media Grid"
+        tools:layout="@layout/fragment_media">
+        <!-- Define actions to other fragments -->
+        <action
+            android:id="@+id/action_mediaFragment_to_imagePreviewFragment"
+            app:destination="@id/imagePreviewFragment" />
+        <action
+            android:id="@+id/action_mediaFragment_to_videoPlayerFragment"
+            app:destination="@id/videoPlayerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/imagePreviewFragment"
+        android:name="com.mcg.imageview.ui.preview.ImagePreviewFragment"
+        android:label="Image Preview"
+        tools:layout="@layout/fragment_image_preview">
+        <!-- Arguments for image URL -->
+        <argument
+            android:name="url"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/videoPlayerFragment"
+        android:name="com.mcg.imageview.ui.preview.VideoPlayerFragment"
+        android:label="Video Player"
+        tools:layout="@layout/fragment_video_player">
+        <!-- Arguments for video URL -->
+        <argument
+            android:name="url"
+            app:argType="string" />
+    </fragment>
+</navigation>

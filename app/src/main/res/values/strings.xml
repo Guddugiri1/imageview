@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Image Viewer</string>
+
+    <!-- Required for your layout -->
+    <string name="fullscreen_image">Full Screen Image</string>
+    <string name="close_icon">Close</string>
+    <string name="media_item_thumbnail">Media item thumbnail</string>
+    <string name="media_type_icon">Media type icon</string>
+</resources>
