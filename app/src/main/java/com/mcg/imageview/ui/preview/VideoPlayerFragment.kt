@@ -33,7 +33,6 @@ class VideoPlayerFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        // Get resource ID from arguments
         val resourceId = arguments?.getInt("resourceId", 0) ?: 0
         if (resourceId != 0) {
             initializePlayer(resourceId)
@@ -44,7 +43,6 @@ class VideoPlayerFragment : Fragment() {
         player = ExoPlayer.Builder(requireContext()).build().also { exoPlayer ->
             binding.videoPlayerView.player = exoPlayer
 
-            // Create a URI for the raw resource
             val rawResourceUri: Uri = RawResourceDataSource.buildRawResourceUri(resourceId)
 
             val mediaItem = ExoMediaItem.fromUri(rawResourceUri)

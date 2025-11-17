@@ -10,7 +10,6 @@
         android:name="com.mcg.imageview.ui.main.MediaFragment"
         android:label="Media Grid"
         tools:layout="@layout/fragment_media">
-        <!-- Define actions to other fragments -->
         <action
             android:id="@+id/action_mediaFragment_to_imagePreviewFragment"
             app:destination="@id/imagePreviewFragment" />
@@ -24,10 +23,9 @@
         android:name="com.mcg.imageview.ui.preview.ImagePreviewFragment"
         android:label="Image Preview"
         tools:layout="@layout/fragment_image_preview">
-        <!-- Arguments for image URL -->
         <argument
-            android:name="url"
-            app:argType="string" />
+            android:name="resourceId"
+            app:argType="integer" />
     </fragment>
 
     <fragment
@@ -35,9 +33,8 @@
         android:name="com.mcg.imageview.ui.preview.VideoPlayerFragment"
         android:label="Video Player"
         tools:layout="@layout/fragment_video_player">
-        <!-- Arguments for video URL -->
         <argument
-            android:name="url"
-            app:argType="string" />
+            android:name="resourceId"
+            app:argType="integer" />
     </fragment>
 </navigation>

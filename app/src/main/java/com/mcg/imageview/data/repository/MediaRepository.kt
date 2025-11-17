@@ -14,7 +14,7 @@ class MediaRepository : IMediaRepository {
     override fun getMediaItems(): Flow<List<MediaItem>> = flow {
         val mockData = listOf(
             MediaItem(1, R.drawable.local_image_1, MediaType.IMAGE),
-            MediaItem(1, R.drawable.local_image_1, MediaType.IMAGE),
+            MediaItem(1, R.drawable.local_image_1, MediaType.VIDEO),
             MediaItem(3, R.drawable.local_image_2, MediaType.IMAGE),
             MediaItem(1, R.drawable.local_image_1, MediaType.IMAGE),
         )
